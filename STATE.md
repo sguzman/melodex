@@ -18,4 +18,7 @@ Bootstrap: five original MIDI-first sketches published; user gave positive initi
 - MDX-0013 feedback: user liked the shorter flourish and clarified that it should contain four notes, with a new lower sustained final note. Preserve this version.
 - MDX-0014 A Moment of Clarity — Four-Note Flourish: derivative of MDX-0013 r1. Retain first three tail pitches/onsets (G4 E4 C4); shorten C4 to 0.20 beats and add C3 at beat 14 with 1.5-beat duration. Final pad extended to match. Opening unchanged. Structural checks passed, including exact four-note descending contour, equal onset spacing, longer final hold, and unchanged parent. Full renderer and live playback unverified.
 
-Next: verify deployment and obtain listening feedback for MDX-0014. No unrelated campaigns authorized.
+- MDX-0014 feedback: user liked the four-note flourish structure, but wanted a lower final note and a slower flourish (2x rather than 4x main melody speed). Preserve this version.
+- MDX-0015 A Moment of Clarity — Deep Resolution: derivative of MDX-0014 r1. Same opening and first three flourish pitches; onset spacing doubled to 0.5 beats and quick durations doubled to 0.4 beats. Final C lowered one octave to C2, 1.5-beat hold retained; final pad extended to match. Structural checks passed for exact opening preservation, half-speed flourish, descending pitches, and lower final note. Full renderer and live playback unverified.
+
+Next: verify deployment and obtain listening feedback for MDX-0015. No unrelated campaigns authorized.
