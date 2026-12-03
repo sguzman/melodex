@@ -1,7 +1,9 @@
 # Project state — 2026-12-03
 
-Bootstrap scope: repository structure, minimal ontology, campaign protocol, five original symbolic sketches, static listening catalog, browser and CLI MIDI/WAV export, tests and Nix development shell.
+Bootstrap: published five original MIDI-first sketches and a static listening catalog. Pages deployment of ee7a475 succeeded; user listened and reported positive feedback across the initial collection. No per-track ratings or approval decisions recorded. Nix lock/build and repository test execution remain unverified. Existing MIT license retained; separate music licensing not designated.
 
-Initial catalog: MDX-0001 through MDX-0005. All are unreviewed sketches; no listening judgments have been recorded. In-memory validation and render smoke checks ran on the core functions during authoring. Repository test execution, Nix lock/build, Pages deployment and browser/audio QA must be verified separately. Pages source should be main /docs; connector cannot change Pages settings.
+## Active request: Forward Motion variation
 
-Next: verify repository tests and deployment; batch listen to A and collect human feedback. Do not begin B–G automatically. Existing MIT license retained; decide separate music licensing before promoting production releases if desired.
+User requested a clone of MDX-0005 with the same first 2–3 seconds and a reset after the fourth climbing step. Interpretation: a step is a four-note arpeggio figure, so copy the first four figures (8 beats at 118 BPM, about 4.07 seconds) including bass, then repeat from the beginning once. MDX-0006 is a distinct derivative of MDX-0005 r1. Original is unchanged. Structural verification compared the copied and repeated note events exactly, with note-range and patch checks. Full renderer and subjective listening not yet verified for MDX-0006.
+
+Next: verify publication and request listening feedback on MDX-0006. If the reset point or shape is not what the user intended, use their feedback to refine the variation. Do not begin unrelated campaigns.
