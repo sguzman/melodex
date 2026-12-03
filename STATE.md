@@ -1,12 +1,17 @@
 # Project state — 2026-12-03
 
-Bootstrap: five original MIDI-first sketches published. User listened and reported positive feedback. Nix lock/build and repository test execution remain unverified. Existing MIT license retained; separate music licensing not designated.
+Bootstrap: five original MIDI-first sketches published; user gave positive initial listening feedback. Nix lock/build and full repository test execution remain unverified. Existing MIT license retained; separate music licensing not designated.
 
-## Composition variations
+## Variation families
 
-- MDX-0005 Forward Motion: original preserved.
-- MDX-0006 Forward Motion — Reset: repeats first four figures, reset at 4.07 s. User confirmed the intended reset structure.
-- MDX-0007 Forward Motion — Turn and Reset: fourth piano figure changes from F4 A4 C5 A4 to F4 A4 G4 E4. User explicitly confirmed this was exactly what they wanted. Preserve both variants; no formal numeric ratings.
-- MDX-0008 Approaching Infinity — Turn and Reset: derivative of MDX-0001 r1 using the approved MDX-0007 pattern. First three bell figures unchanged; fourth changes F4 C5 F5 A5 to F4 C5 A4 E4. Original first eight beats of pad and tempo (84 BPM) preserved, two cycles, reset at 5.71 s. Structural checks confirmed only two pitch edits per cycle and identical repetitions. Full renderer and listening unverified for MDX-0008.
+- MDX-0005 Forward Motion original preserved.
+- MDX-0006 Forward Motion — Reset: user confirmed four-step reset.
+- MDX-0007 Forward Motion — Turn and Reset: user confirmed the descending fourth figure was exactly right for this piece.
+- MDX-0008 Approaching Infinity — Turn and Reset: user rejected descending fourth figure for this piece; retained as refine, with actual feedback in catalog.
+- MDX-0009 Approaching Infinity — Repeat Third: exact repeat of third bell and pad figure in fourth position.
+- MDX-0010 Approaching Infinity — Capped Ascent: original fourth bell notes 65,72,77,81 become 65,72,77,79; pad unchanged.
+- MDX-0011 Approaching Infinity — Gentle Ascent: fourth bell notes 65,69,72,77; pad unchanged.
 
-Next: verify Pages deployment and obtain user listening feedback for MDX-0008. No unrelated campaigns authorized.
+All three new alternatives retain the first three figures exactly, rise strictly within the fourth figure, peak below original fourth figure, and reset after 8 beats (5.71 s at 84 BPM). Two identical cycles. Structural checks passed on all three. Browser playback, full renderer and latest Pages deployment remain to be verified. No subjective winner assigned.
+
+Next: user compares MDX-0009–0011 by ear; choose or refine based on feedback. No unrelated campaigns authorized.
