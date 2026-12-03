@@ -1,0 +1,3 @@
+# Agent operating instructions
+
+Read README.md, WORKFLOW.md, CAMPAIGNS.md, STATE.md and docs/ontology.json before work. Preserve main history; use small coherent commits. Do not alter licensing, publish third-party assets, or claim subjective listening or success without evidence. Keep repository state resumable. Run node --test tools/test.mjs and node tools/render.mjs before publishing catalog or engine changes; report unavailable checks. Use Nix, no npm, CPU by default. Prefer original MIDI-first sketches and simple reusable machinery over large frameworks. Do not add campaigns or keep iterating after the approved scope ends. Batch human listening requests.

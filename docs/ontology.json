@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "emotions": [
+    "wonder",
+    "serenity",
+    "melancholy",
+    "nostalgia",
+    "dread",
+    "joy",
+    "longing",
+    "determination",
+    "hope",
+    "mystery",
+    "tension",
+    "relief"
+  ],
+  "functions": [
+    "introduction",
+    "exposition",
+    "discovery",
+    "contemplation",
+    "build-up",
+    "breakthrough",
+    "climax",
+    "resolution",
+    "credits"
+  ],
+  "forms": [
+    "motif",
+    "riff",
+    "loop",
+    "sketch",
+    "soundtrack",
+    "song"
+  ],
+  "patches": [
+    "piano",
+    "bell",
+    "pad",
+    "bass"
+  ],
+  "statuses": [
+    "sketch",
+    "reviewed",
+    "refine",
+    "approved",
+    "archived"
+  ]
+}
