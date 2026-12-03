@@ -21,4 +21,7 @@ Bootstrap: five original MIDI-first sketches published; user gave positive initi
 - MDX-0014 feedback: user liked the four-note flourish structure, but wanted a lower final note and a slower flourish (2x rather than 4x main melody speed). Preserve this version.
 - MDX-0015 A Moment of Clarity — Deep Resolution: derivative of MDX-0014 r1. Same opening and first three flourish pitches; onset spacing doubled to 0.5 beats and quick durations doubled to 0.4 beats. Final C lowered one octave to C2, 1.5-beat hold retained; final pad extended to match. Structural checks passed for exact opening preservation, half-speed flourish, descending pitches, and lower final note. Full renderer and live playback unverified.
 
-Next: verify deployment and obtain listening feedback for MDX-0015. No unrelated campaigns authorized.
+- MDX-0015 feedback: user reported C2 sounded like pure bass and questioned whether it was too low. No change to timing requested.
+- MDX-0016 A Moment of Clarity — Balanced Resolution: derivative of MDX-0015 r1; only final melody pitch raised from C2 to G2 (98 Hz), between C2 and C3 and a chord tone of the final C-major harmony. All timing and other events preserved. Exact event comparison passed; subjective listening and full renderer unverified.
+
+Next: verify deployment and obtain listening feedback for MDX-0016. No unrelated campaigns authorized.

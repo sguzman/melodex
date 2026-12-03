@@ -4237,5 +4237,246 @@
     ],
     "parent_id": "MDX-0014",
     "parent_revision": 1
+  },
+  {
+    "id": "MDX-0016",
+    "title": "A Moment of Clarity — Balanced Resolution",
+    "revision": 1,
+    "campaign": "A",
+    "bpm": 92,
+    "form": "sketch",
+    "emotions": [
+      "tension",
+      "hope",
+      "relief"
+    ],
+    "trajectory": [
+      "tension",
+      "hope",
+      "relief"
+    ],
+    "functions": [
+      "breakthrough",
+      "resolution"
+    ],
+    "status": "sketch",
+    "description": "The measured four-note flourish resolves on G2, between the previous C3 and C2 endings, for a more audible low melodic finish.",
+    "provenance": "Original AI-assisted derivative of MDX-0015 r1. User reported the final C2 sounded like pure bass and may be too low. Raise only that sustained melody pitch from C2 (MIDI 36) to G2 (43), retaining all other notes, timing, instruments, velocities and pad harmony. G is a chord tone of the final C-major harmony.",
+    "license": "MIT repository license; no separate music license designated",
+    "review": null,
+    "tracks": [
+      {
+        "patch": "piano",
+        "program": 0,
+        "notes": [
+          [
+            0,
+            0.85,
+            64,
+            76
+          ],
+          [
+            1,
+            0.85,
+            65,
+            76
+          ],
+          [
+            2,
+            0.85,
+            69,
+            76
+          ],
+          [
+            3,
+            0.85,
+            65,
+            76
+          ],
+          [
+            4,
+            0.85,
+            64,
+            76
+          ],
+          [
+            5,
+            0.85,
+            62,
+            76
+          ],
+          [
+            6,
+            0.85,
+            65,
+            76
+          ],
+          [
+            7,
+            0.85,
+            67,
+            76
+          ],
+          [
+            8,
+            0.85,
+            69,
+            76
+          ],
+          [
+            9,
+            0.85,
+            72,
+            76
+          ],
+          [
+            10,
+            0.85,
+            71,
+            76
+          ],
+          [
+            11,
+            0.85,
+            67,
+            76
+          ],
+          [
+            12,
+            1.2,
+            64,
+            88
+          ],
+          [
+            13.25,
+            0.4,
+            67,
+            82
+          ],
+          [
+            13.75,
+            0.4,
+            64,
+            76
+          ],
+          [
+            14.25,
+            0.4,
+            60,
+            71
+          ],
+          [
+            14.75,
+            1.5,
+            43,
+            76
+          ]
+        ]
+      },
+      {
+        "patch": "pad",
+        "program": 89,
+        "notes": [
+          [
+            0,
+            3.8,
+            45,
+            52
+          ],
+          [
+            0,
+            3.8,
+            52,
+            52
+          ],
+          [
+            0,
+            3.8,
+            60,
+            52
+          ],
+          [
+            0,
+            3.8,
+            64,
+            52
+          ],
+          [
+            4,
+            3.8,
+            43,
+            52
+          ],
+          [
+            4,
+            3.8,
+            50,
+            52
+          ],
+          [
+            4,
+            3.8,
+            59,
+            52
+          ],
+          [
+            4,
+            3.8,
+            65,
+            52
+          ],
+          [
+            8,
+            3.8,
+            41,
+            52
+          ],
+          [
+            8,
+            3.8,
+            48,
+            52
+          ],
+          [
+            8,
+            3.8,
+            57,
+            52
+          ],
+          [
+            8,
+            3.8,
+            60,
+            52
+          ],
+          [
+            12,
+            4.25,
+            48,
+            58
+          ],
+          [
+            12,
+            4.25,
+            55,
+            58
+          ],
+          [
+            12,
+            4.25,
+            64,
+            58
+          ],
+          [
+            12,
+            4.25,
+            72,
+            58
+          ]
+        ]
+      }
+    ],
+    "parent_id": "MDX-0015",
+    "parent_revision": 1
   }
 ]
