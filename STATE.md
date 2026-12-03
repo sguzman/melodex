@@ -6,12 +6,10 @@ Bootstrap: five original MIDI-first sketches published; user gave positive initi
 
 - MDX-0005 Forward Motion original preserved.
 - MDX-0006 Forward Motion — Reset: user confirmed four-step reset.
-- MDX-0007 Forward Motion — Turn and Reset: user confirmed the descending fourth figure was exactly right for this piece.
-- MDX-0008 Approaching Infinity — Turn and Reset: user rejected descending fourth figure for this piece; retained as refine, with actual feedback in catalog.
-- MDX-0009 Approaching Infinity — Repeat Third: exact repeat of third bell and pad figure in fourth position.
-- MDX-0010 Approaching Infinity — Capped Ascent: original fourth bell notes 65,72,77,81 become 65,72,77,79; pad unchanged.
-- MDX-0011 Approaching Infinity — Gentle Ascent: fourth bell notes 65,69,72,77; pad unchanged.
+- MDX-0007 Forward Motion — Turn and Reset: user confirmed this was exactly right for this piece.
+- MDX-0008 Approaching Infinity — Turn and Reset: user rejected descending fourth figure; retained as refine.
+- MDX-0009–0011 Approaching Infinity alternatives: user said not quite right and elected to stop this family. Retain artifacts, archive these alternatives; no winner or individual rating inferred. No further iteration authorized.
+- MDX-0004 A Moment of Clarity: original preserved.
+- MDX-0012 A Moment of Clarity — Closing Flourish: user requested a consonant third note and a conclusive flourish after the eight-second arrival, ending lower. Third melody note G-sharp4 becomes A4 (A minor root). Opening through beat 11 otherwise unchanged; existing E4 arrival on C major at beat 12 (7.83 s) emphasized. Short rise to C5 followed by descending C-major figure resolves on C4 at beat 16.75 (10.92 s); held final chord. Structural checks passed (opening, lower final note, non-overlapping events, parent preservation). Full renderer and live browser audio remain unverified.
 
-All three new alternatives retain the first three figures exactly, rise strictly within the fourth figure, peak below original fourth figure, and reset after 8 beats (5.71 s at 84 BPM). Two identical cycles. Structural checks passed on all three. Browser playback, full renderer and latest Pages deployment remain to be verified. No subjective winner assigned.
-
-Next: user compares MDX-0009–0011 by ear; choose or refine based on feedback. No unrelated campaigns authorized.
+Next: verify publication of MDX-0012 and obtain user listening feedback. No unrelated campaigns authorized.
